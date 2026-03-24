@@ -1,0 +1,6 @@
+@ERDM.CaseManagement.Service_HostAddress = http://localhost:5002
+
+GET {{ERDM.CaseManagement.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
